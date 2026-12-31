@@ -1,0 +1,15 @@
+*
+!/.gitignore
+!/README.md
+!/index.html
+!/app.css
+!/app.js
+!/workbench-core.js
+!/task-intake.js
+!/project-calendar.js
+!/support-matrix.js
+!/store.js
+!/manage.html
+!/manage.js
+!/manage.css
+!/customize.js
